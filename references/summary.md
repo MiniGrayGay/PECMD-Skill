@@ -1,0 +1,154 @@
+# PECMD Reference Summary
+
+Compact facts for quick skill loading.
+
+## Most Represented Commands In Examples
+
+- `ENVI`: 305
+- `_SUB`: 294
+- `_END`: 293
+- `TEAM`: 221
+- `SET`: 220
+- `CALL`: 203
+- `MESS`: 200
+- `CALC`: 170
+- `IFEX`: 158
+- `ITEM`: 139
+- `FIND`: 130
+- `EXIT`: 125
+- `LABE`: 109
+- `LOGS`: 88
+- `MSTR`: 84
+- `EXEC`: 82
+- `EDIT`: 74
+- `WAIT`: 70
+- `KILL`: 69
+- `LOOP`: 65
+- `FORX`: 60
+- `TIME`: 57
+- `CODE`: 56
+- `LIST`: 54
+- `FILE`: 42
+- `POS`: 42
+- `PART`: 40
+- `DLL`: 37
+- `THREAD`: 31
+- `BASE`: 30
+- `TABL`: 29
+- `READ`: 26
+- `LOAD`: 26
+- `FDRV`: 24
+- `DISK`: 23
+- `MENU`: 23
+- `REGI`: 23
+- `MEMO`: 22
+- `PBAR`: 20
+- `GETF`: 20
+
+## High-Risk Example Files
+
+- `示例\BCDTOOL.WCS` - DISK
+- `示例\BuildIcon.wcs` - FILE
+- `示例\CheckHybridMBR.WCS` - DISK, PART
+- `示例\DEVI列出ID.wcs` - DEVI
+- `示例\DISK定C的用法.WCS` - DISK, PART, SHOW
+- `示例\FindActive.WCS` - PART
+- `示例\FINDFILES.WCS` - FILE, REGI
+- `示例\FmtUDEx.wcs` - DFMT
+- `示例\GET_DRV_TP.wcs` - PART, SHOW
+- `示例\GETALLMBR.wcs` - DISK, PART
+- `示例\GetBootDev.wcs` - FILE, PART, REGI
+- `示例\getmbr.wcs` - DISK
+- `示例\GetPhyPt.wcs` - PART
+- `示例\GetPtDev.wcs` - FILE, PART, REGI
+- `示例\HKEY注销.WCS` - HKEY
+- `示例\HKEY注销2.WCS` - HKEY
+- `示例\IsConnectInternet.wcs` - FILE
+- `示例\ISO加载卸载.wcs` - PART
+- `示例\LIST_PART_TP.wcs` - PART
+- `示例\ListDiskVol.WCS` - PART, SHOW
+- `示例\MBROS映射.wcs` - PART, SHOW, SHUT
+- `示例\Mk3PART.WCS` - DFMT, DISK, PART, SHOW
+- `示例\MKPECMDBIG5.WCS` - FILE
+- `示例\mount500M.wcs` - DISK, PART, SHOW
+- `示例\mount_label.wcs` - PART, SHOW
+- `示例\NetShare.WCS` - FILE
+- `示例\ORDDISK.WCS` - DISK, PART, REGI, SHOW
+- `示例\ORDERUSB.WCS` - REGI, SHOW
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - FILE
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - DEVI
+- `示例\PETOOLS_LINK.WCS` - FILE
+- `示例\RSMB.WCS` - FILE
+- `示例\RUNASUSER.WCS` - USER
+- `示例\SeTemp.wcs` - FILE
+- `示例\SHEL切换到My桌面.wcs` - FILE
+- `示例\SHOW_PART_TP.wcs` - PART
+- `示例\SMART硬盘信息.wcs` - DISK, FILE
+- `示例\SMART硬盘信息.wcs.LOG` - DISK, FILE
+- `示例\StartKBD破解.wcs.wcs` - REGI
+- `示例\SwapDrv.wcs` - PART
+- `示例\TABL_SCROLL_VISABLE.wcs` - FILE
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - FILE
+- `示例\TaskbarPbr-tst.wcs` - FILE
+- `示例\TEST1.wcs` - HKEY
+- `示例\TEST_FILE_PATH.wcs` - FILE
+- `示例\TestDrvInf.wcs` - DEVI, FILE
+- `示例\TESTMBR.wcs` - DISK, PART
+- `示例\THREAD个数.wcs` - FILE
+- `示例\UDTOOL.wcs` - FILE, REGI
+- `示例\VHD-Private.wcs` - PART
+- `示例\VHD.wcs` - FILE, PART, REGI
+- `示例\WCS2HTMLBBS.WCS` - DEVI, DISK, EJEC, FBWF, FILE, HIVE, HKEY, PART, REGI, SERV, SHOW, SHUT, USER
+- `示例\WIN8PE登录\admin.ini` - FILE, REGI
+- `示例\WIN8PE登录\su.ini` - FILE, REGI
+- `示例\以其它用户运行程序.wcs` - USER
+- `示例\分区演示.wcs` - DISK, PART
+- `示例\分区演示.说明框.wcs` - DISK, PART
+- `示例\分区演示.说明框2.wcs` - DISK, PART
+- `示例\分区管理.wcs` - DISK, PART, SHOW
+- `示例\分页模拟演示.wcs` - DISK
+- `示例\列出U盘.WCS` - DISK, FILE, PART
+- `示例\创建混合MBR.wcs` - PART
+- `示例\可以调用内部命令的内部脚本示例.wcs` - FILE
+- `示例\可以调用内部命令的内部脚本示例2.wcs` - FILE
+- `示例\右键注册器\Burner.wcs` - FILE, REGI
+- `示例\启动内存盘IE.WCS` - REGI, USER
+- `示例\备份恢复分区.WCS` - PART
+- `示例\复件FINDFILES.WCS` - FILE, REGI
+- `示例\复杂_长REG.reg.ini` - REGI
+- `示例\多线程.界面长时间初始化.WCS` - FILE
+- `示例\多线程优化的ManulSetLoadMode.WCS` - FILE
+- `示例\快速测试PECMD.INI` - FILE, PART
+- `示例\恢复MBROS_MBR.WCS` - FILE, PART
+- `示例\恢复WINDOWS.WCS` - DISK, PART, SHOW
+- `示例\恢复性卸载.WCS` - SHOW
+- `示例\批处理形式的WCS脚本.cmd` - FILE
+- `示例\拷贝测速.wcs` - FILE
+- `示例\最精简PECMD.INI\PECMD.INI` - FBWF
+- `示例\格式化分区信息.wcs` - PART
+- `示例\正常系统系统热键.wcs` - HKEY
+- `示例\测试BROW.wcs` - FILE
+- `示例\物理磁盘列表.wcs` - DISK, PART
+- `示例\物理磁盘列表详细.wcs` - DISK, PART
+- `示例\物理磁盘列表详细_可过滤.wcs` - DISK, PART
+- `示例\环境变量同步-精准.wcs` - REGI
+- `示例\生成磁盘镜像.wcs` - FILE, PART
+- `示例\磁盘分区信息.wcs` - DISK, PART
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - HIVE, REGI
+- `示例\空闲休眠.wcs` - SHUT
+- `示例\空闲关机.wcs` - SHUT
+- `示例\窗口HKEY.WCS` - HKEY
+- `示例\窗口热键.wcs` - HKEY
+- `示例\繁简体切换演示.WCS` - FILE
+- `示例\获取盘符或分区对应的Volume.wcs` - PART, SHOW
+- `示例\解答集\_SUB内延时.wcs` - SHOW
+- `示例\调用进程传回数据-共享内存.wcs` - DEVI
+- `示例\调用进程传回数据-标准错误输出.wcs` - DEVI
+- `示例\软键盘\软键盘v4.WCS` - REGI
+- `示例\软键盘\软键盘v5.WCS` - REGI
+- `示例\运行一次实例.WCS` - FILE, REGI
+- `示例\进程同步.wcs` - FILE, REGI
+- `示例\进程管理器V2.wcs` - REGI
+- `示例\选择虚存磁盘.WCS` - HKEY, REGI
+- `示例\隐藏分区的算法.wcs` - PART
+- `示例\默认颜色内置脚本.wcs` - FILE

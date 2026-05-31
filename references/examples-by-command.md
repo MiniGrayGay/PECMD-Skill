@@ -1,0 +1,4695 @@
+# PECMD Examples By Command
+
+Reverse index from detected command names to example scripts.
+
+## ADSL (3)
+
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## BASE (30)
+
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MemoryCopy测试.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WM_消息.wcs` - themes=variables-strings,messages-events-hotkeys; SET  ::WM_REFLECT_BASE=0xBC00
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## BROW (18)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+
+## CALC (170)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CAB内可执行文件直接执行.wcs` - themes=variables-strings,process-dll; EXEC  -exe:cab:Tools.cab:CALC.exe =CALC
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MemoryCopy测试.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\ShuZu数组.WCS` - themes=flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UD支持.wcs` - themes=variables-strings,process-dll,disk-partition; MOUN -udm  listud  &V  -udmask: 0x78 \\.\PhysicalDrive1 ""
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\WM_消息.wcs` - themes=variables-strings,messages-events-hotkeys; SET  ::WM_REFLECT_BASE=0xBC00
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\执行自解压内子文件.wcs` - themes=variables-strings,process-dll; EXEC  -exe:*ex:Tools.exe:CALC.exe =CALC  aaa  bbb  ccc
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试内存不足.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; LOGS  **2 * %CurFile%.LOG
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\计算耗时.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\超长命令行.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ Forcelocal=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## CALL (203)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT-LABE-3D轮廓演示.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WIN3,W350H333,EDIT LABE 3D轮廓演示,
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit滚动.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI A=XXXXXX0
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\LABE透明文本.wcs` - themes=gui-controls,flow-functions,process-dll; call @Win1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\MemoryCopy测试.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\MENU_测试.wcs` - themes=gui-controls,flow-functions,process-dll; #code=936 //GBK
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\pecmd.exe.autoapp.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; LOGS  *  X.LOG
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\popmenu_测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET &TPM_RIGHTALIGN=0x0008
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询.TXT` - themes=flow-functions,variables-strings,process-dll,tables-lists; PECMD标准方法1: //直接操作
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TEST_消息映射.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\分割线.wcs` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\可变定时器.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; WIN1
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\固定窗口.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WinMenu, L200T100W200H150,,,,-
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多线程示例.WCS` - themes=flow-functions,process-dll,messages-events-hotkeys; _SUB  ThreadFun1   //子线程1的工组
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滑块演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进度条加文本.WCS` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\限高List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+
+## CHEK (18)
+
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## CMPS (2)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\压缩测试.wcs` - themes=startup-shell; CMPS  -f "TEST1.wcs"  "TEST1.WCZ"
+
+## CODE (56)
+
+- `示例\ANSI-HEX.wcs` - themes=variables-strings,messages-events-hotkeys; CODE  *,A,*ANSI,HEX
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\DEVI列出ID.wcs` - themes=variables-strings,device-network-ipc,messages-events-hotkeys; risk=DEVI; #code=950T936
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MENU_测试.wcs` - themes=gui-controls,flow-functions,process-dll; #code=936 //GBK
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\PECMD2012读取整个文件.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PE对象制作和提取.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\StartKBD破解.wcs.wcs` - themes=process-dll,files-registry-shortcuts; risk=REGI; #code=936
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\批处理形式的WCS脚本.cmd` - themes=startup-shell,flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; ::hidecmd::
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\插件TEST.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## COME (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## DATE (19)
+
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\获得指针中的内容01.wcs` - themes=variables-strings; ENVI-mkfixdummy &&fd=%&pFIND_DATA%;(4*4+8*3+2*260)  // 结构长度 找资料，WIN32_FIND_DATA结构的字节数，自己数
+- `示例\计算耗时.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+
+## DEVI (6)
+
+- `示例\DEVI列出ID.wcs` - themes=variables-strings,device-network-ipc,messages-events-hotkeys; risk=DEVI; #code=950T936
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-标准错误输出.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+
+## DFMT (2)
+
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+
+## DIR (8)
+
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+
+## DISK (23)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\getmbr.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+
+## DISP (5)
+
+- `示例\MENU_测试.wcs` - themes=gui-controls,flow-functions,process-dll; #code=936 //GBK
+- `示例\popmenu_测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET &TPM_RIGHTALIGN=0x0008
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+
+## DLL (37)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\ENVI-sys.wcs` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\pecmd.exe.autoapp.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; LOGS  *  X.LOG
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+
+## DTIM (4)
+
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+
+## EDIT (74)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT-LABE-3D轮廓演示.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WIN3,W350H333,EDIT LABE 3D轮廓演示,
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit滚动.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI A=XXXXXX0
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\Gui进度测试.wcs` - themes=gui-controls,flow-functions,process-dll; WIN1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\TABS_标签切换2.txt` - themes=gui-controls,tables-lists; 》》  // 请教一下，当标签在Title1和Title2之间来回切换（多次）时，以上两个控件（GR001、StayHere）仍能显示该怎么办？
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TEST_消息映射.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\滑块演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+
+## EJEC (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## ENVI (305)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\ANSI-HEX.wcs` - themes=variables-strings,messages-events-hotkeys; CODE  *,A,*ANSI,HEX
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit滚动.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI A=XXXXXX0
+- `示例\envi-env.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\ENVI-sys.wcs` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\getmbr.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK; #!PECMD
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\LABE_CENTORX.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI$ NL=0d 0a
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\LIST_UDISK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys,tables-lists; ENVI UDISK=
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\MemoryCopy测试.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PECMD4不能运行的代码.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; LOGS  X.LOG
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE对象制作和提取.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询.TXT` - themes=flow-functions,variables-strings,process-dll,tables-lists; PECMD标准方法1: //直接操作
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEAM嵌套.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\test_read_cmd.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TEST_消息映射.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\使窗口最小使化2.WCS` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\克隆运行变量.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\内存成组命令1.wcs` - themes=variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\内存成组命令2.wcs` - themes=startup-shell,variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\创建混合MBR.wcs` - themes=startup-shell,variables-strings,disk-partition; risk=PART; LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可以调用内部命令的内部脚本示例2.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\子目录级数FORX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拖动敏感区.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\插件TEST.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\格式化分区信息.wcs` - themes=gui-controls,tables-lists,variables-strings,disk-partition; risk=PART; #!PECMD
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\测试内存不足.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; LOGS  **2 * %CurFile%.LOG
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滑块演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\环境变量同步-精准.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=REGI; ENVI^ EnviMode=1
+- `示例\环境变量同步.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; ENVI^  EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\监视本窗口位置.wcs` - themes=flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\空格对齐.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$  SP10=*10 0x20   //10个空格
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口和MESS同时出.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\获得指针中的内容01.wcs` - themes=variables-strings; ENVI-mkfixdummy &&fd=%&pFIND_DATA%;(4*4+8*3+2*260)  // 结构长度 找资料，WIN32_FIND_DATA结构的字节数，自己数
+- `示例\获得指针中的内容02.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$# &&wi0=41 00 41 00 41 00  *514 00  31 32 33 34 35 36 37 38 39 3A 3B 3C 3D 3E 3F 30  
+- `示例\获得指针中的内容03.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\限高List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\非窗口控件操作.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\颜色.无焦点.进度-按钮.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^  ForceLocal=1
+- `示例\默认颜色内置脚本.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## EXEC (82)
+
+- `示例\0体积截图.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; THREAD* WAIT  3900
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\CAB内可执行文件直接执行.wcs` - themes=variables-strings,process-dll; EXEC  -exe:cab:Tools.cab:CALC.exe =CALC
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\ENVI-sys.wcs` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\Gui进度测试.wcs` - themes=gui-controls,flow-functions,process-dll; WIN1
+- `示例\LOAD函数.wcs` - themes=startup-shell,flow-functions,process-dll,messages-events-hotkeys; MESS 文件 MAIN
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\PECMD4不能运行的代码.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; LOGS  X.LOG
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\StartKBD破解.wcs.wcs` - themes=process-dll,files-registry-shortcuts; risk=REGI; #code=936
+- `示例\system_fstype.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB GETSYSTYPE
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\test_read_cmd.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\UD支持.wcs` - themes=variables-strings,process-dll,disk-partition; MOUN -udm  listud  &V  -udmask: 0x78 \\.\PhysicalDrive1 ""
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\windows版本.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\以其它用户运行程序.wcs` - themes=process-dll; risk=USER; EXEC --user:zhangsan --passwd:123 cmd.exe
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\克隆运行变量.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\执行自解压内子文件.wcs` - themes=variables-strings,process-dll; EXEC  -exe:*ex:Tools.exe:CALC.exe =CALC  aaa  bbb  ccc
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\最近一级的PE变量继承为环境变量.wcs` - themes=variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\环境变量同步-精准.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=REGI; ENVI^ EnviMode=1
+- `示例\环境变量同步.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; ENVI^  EnviMode=1
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-标准错误输出.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\超长命令行.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ Forcelocal=1
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## EXIT (125)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\ShuZu数组.WCS` - themes=flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\可以调用内部命令的内部脚本示例.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\可以调用内部命令的内部脚本示例2.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\备份恢复分区.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; EXIT  //危险， 要运行，注释本行
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\子目录级数FORX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\批处理形式的WCS脚本.cmd` - themes=startup-shell,flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; ::hidecmd::
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-标准错误输出.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\默认颜色内置脚本.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; #!pecmd
+
+## FBWF (2)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\最精简PECMD.INI\PECMD.INI` - themes=startup-shell,messages-events-hotkeys; risk=FBWF; FBWF P40  L60  H96
+
+## FDIR (9)
+
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## FDRV (24)
+
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\磁盘符列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB XX,W200H200
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## FEXT (4)
+
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## FILE (42)
+
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可以调用内部命令的内部脚本示例.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\可以调用内部命令的内部脚本示例2.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复MBROS_MBR.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; risk=FILE,PART; _SUB RestoreMBROS_MBR  //保留菜单
+- `示例\批处理形式的WCS脚本.cmd` - themes=startup-shell,flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; ::hidecmd::
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\默认颜色内置脚本.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; #!pecmd
+
+## FIND (130)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\getmbr.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK; #!PECMD
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\LIST_UDISK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys,tables-lists; ENVI UDISK=
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\ShuZu数组.WCS` - themes=flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\列出所有进程.wcs` - themes=flow-functions,messages-events-hotkeys,process-dll; FIND --pid*@  &&L,
+- `示例\可以调用内部命令的内部脚本示例.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\可以调用内部命令的内部脚本示例2.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\默认颜色内置脚本.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; #!pecmd
+
+## FLNK (2)
+
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## FNAM (4)
+
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+
+## FONT (17)
+
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\限高List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\颜色.无焦点.进度-按钮.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^  ForceLocal=1
+
+## FORM (9)
+
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\LIST_UDISK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys,tables-lists; ENVI UDISK=
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## FORX (60)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\LIST_UDISK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys,tables-lists; ENVI UDISK=
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\子目录级数FORX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\调试终端.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; FORX * 1 2 3 4,&i, TEAM WRIT CONOUT$,$+0,调试终端1234| WAIT 1000
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## GETF (20)
+
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\getmbr.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK; #!PECMD
+- `示例\PECMD2012读取整个文件.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\插件TEST.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+
+## GROU (19)
+
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABS_标签切换2.txt` - themes=gui-controls,tables-lists; 》》  // 请教一下，当标签在Title1和Title2之间来回切换（多次）时，以上两个控件（GR001、StayHere）仍能显示该怎么办？
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+
+## HASH (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## HELP (4)
+
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\默认颜色内置脚本.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; #!pecmd
+
+## HIDE (6)
+
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\格式化分区信息.wcs` - themes=gui-controls,tables-lists,variables-strings,disk-partition; risk=PART; #!PECMD
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+
+## HIVE (2)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+
+## HKEY (8)
+
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\正常系统系统热键.wcs` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\窗口HKEY.WCS` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## HOME (3)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+
+## HOTK (5)
+
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\最精简PECMD.INI\PECMD.INI` - themes=startup-shell,messages-events-hotkeys; risk=FBWF; FBWF P40  L60  H96
+- `示例\正常系统系统热键2.wcs` - themes=startup-shell,flow-functions,messages-events-hotkeys; @IFEX X.LOG, LOGS * X.LOG
+
+## IFEX (158)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\PECMD2012读取整个文件.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEAM嵌套.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\windows版本.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\正常系统系统热键.wcs` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\正常系统系统热键2.wcs` - themes=startup-shell,flow-functions,messages-events-hotkeys; @IFEX X.LOG, LOGS * X.LOG
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\获得指针中的内容03.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+
+## IMAG (11)
+
+- `示例\flash-jjmn.wcs` - themes=gui-controls,flow-functions,visual-media; ENVI^ EnviMode=1
+- `示例\flash6.wcs` - themes=gui-controls,flow-functions,visual-media; ENVI^ EnviMode=1
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+
+## IMPORT (4)
+
+- `示例\TEST2import.wcs` - themes=misc; import  import1.wcs
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+
+## INIT (7)
+
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\创建混合MBR.wcs` - themes=startup-shell,variables-strings,disk-partition; risk=PART; LOGS * X.LOG
+- `示例\最精简PECMD.INI\PECMD.INI` - themes=startup-shell,messages-events-hotkeys; risk=FBWF; FBWF P40  L60  H96
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+
+## IPAD (3)
+
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+
+## ITEM (139)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\Edit滚动.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI A=XXXXXX0
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\Gui进度测试.wcs` - themes=gui-controls,flow-functions,process-dll; WIN1
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\LABE透明文本.wcs` - themes=gui-controls,flow-functions,process-dll; call @Win1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.txt` - themes=gui-controls,tables-lists; 》》  // 请教一下，当标签在Title1和Title2之间来回切换（多次）时，以上两个控件（GR001、StayHere）仍能显示该怎么办？
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\使窗口最小使化2.WCS` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\固定窗口.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WinMenu, L200T100W200H150,,,,-
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件无默认焦点.wcs` - themes=gui-controls,flow-functions,messages-events-hotkeys; WIN1
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口和MESS同时出.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\颜色.无焦点.进度-按钮.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^  ForceLocal=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## KILL (69)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LABE透明文本.wcs` - themes=gui-controls,flow-functions,process-dll; call @Win1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SHEL切换到Explorer.wcs` - themes=startup-shell,flow-functions,process-dll; SHEL %SystemRoot%\explorer.exe
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\固定窗口.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WinMenu, L200T100W200H150,,,,-
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\拖动敏感区.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## LABE (109)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT-LABE-3D轮廓演示.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WIN3,W350H333,EDIT LABE 3D轮廓演示,
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\LABE_CENTORX.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI$ NL=0d 0a
+- `示例\LABE透明文本.wcs` - themes=gui-controls,flow-functions,process-dll; call @Win1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TEST_消息映射.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\凸起的LABE.wcs` - themes=gui-controls,flow-functions; ENVI^ EnviMode=1
+- `示例\分割线.wcs` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\固定窗口.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WinMenu, L200T100W200H150,,,,-
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拖动敏感区.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\控件无默认焦点.wcs` - themes=gui-controls,flow-functions,messages-events-hotkeys; WIN1
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\进度条加文本.WCS` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## LINK (4)
+
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+
+## LIST (54)
+
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\备份恢复分区.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; EXIT  //危险， 要运行，注释本行
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\格式化分区信息.wcs` - themes=gui-controls,tables-lists,variables-strings,disk-partition; risk=PART; #!PECMD
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\磁盘符列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB XX,W200H200
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\限高List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+
+## LOAD (26)
+
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\LOAD函数.wcs` - themes=startup-shell,flow-functions,process-dll,messages-events-hotkeys; MESS 文件 MAIN
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\内存成组命令2.wcs` - themes=startup-shell,variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\压缩测试.wcs` - themes=startup-shell; CMPS  -f "TEST1.wcs"  "TEST1.WCZ"
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\批处理形式的WCS脚本.cmd` - themes=startup-shell,flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; ::hidecmd::
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\眼睛护士.cmh` - themes=startup-shell; start "" pecmd load 眼睛护士.wcs
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## LOCK (10)
+
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\LOCK_测试.wcs` - themes=flow-functions; _SUB MyMESS,L%~1W250H150,%~2  //可定位对话框
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+
+## LOGO (3)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+
+## LOGS (88)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DEVI列出ID.wcs` - themes=variables-strings,device-network-ipc,messages-events-hotkeys; risk=DEVI; #code=950T936
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\pecmd.exe.autoapp.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; LOGS  *  X.LOG
+- `示例\PECMD4不能运行的代码.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; LOGS  X.LOG
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\struct结构体.wcs` - themes=variables-strings,messages-events-hotkeys; LOGS * %&CurFile%.LOG
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\创建混合MBR.wcs` - themes=startup-shell,variables-strings,disk-partition; risk=PART; LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\正常系统系统热键.wcs` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\正常系统系统热键2.wcs` - themes=startup-shell,flow-functions,messages-events-hotkeys; @IFEX X.LOG, LOGS * X.LOG
+- `示例\测试内存不足.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; LOGS  **2 * %CurFile%.LOG
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\超长命令行.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ Forcelocal=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## LOOP (65)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\ShuZu数组.WCS` - themes=flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试内存不足.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; LOGS  **2 * %CurFile%.LOG
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+
+## LPOS (11)
+
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+
+## LSTR (13)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\默认颜色内置脚本.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; #!pecmd
+
+## MAIN (7)
+
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LOAD函数.wcs` - themes=startup-shell,flow-functions,process-dll,messages-events-hotkeys; MESS 文件 MAIN
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+
+## MDIR (4)
+
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+
+## MEMO (22)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+
+## MENU (23)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\MENU_测试.wcs` - themes=gui-controls,flow-functions,process-dll; #code=936 //GBK
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\popmenu_测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET &TPM_RIGHTALIGN=0x0008
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\右键注册器\Burner.wcs.ini` - themes=gui-controls,variables-strings; SET MENU=焚化文件
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## MESS (200)
+
+- `示例\ANSI-HEX.wcs` - themes=variables-strings,messages-events-hotkeys; CODE  *,A,*ANSI,HEX
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DEVI列出ID.wcs` - themes=variables-strings,device-network-ipc,messages-events-hotkeys; risk=DEVI; #code=950T936
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\envi-env.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\getmbr.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK; #!PECMD
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\import1.wcs` - themes=flow-functions,messages-events-hotkeys; _SUB  IMPORT_FUN
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\LIST_UDISK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys,tables-lists; ENVI UDISK=
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LOAD函数.wcs` - themes=startup-shell,flow-functions,process-dll,messages-events-hotkeys; MESS 文件 MAIN
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\MemoryCopy测试.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\pecmd.exe.autoapp.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; LOGS  *  X.LOG
+- `示例\PECMD.HELLO2.WCS` - themes=messages-events-hotkeys; MESS HELLO WORLD@WCS 插件演示#OK
+- `示例\PECMD2012读取整个文件.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\PECMD4不能运行的代码.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; LOGS  X.LOG
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PE对象制作和提取.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\struct结构体.wcs` - themes=variables-strings,messages-events-hotkeys; LOGS * %&CurFile%.LOG
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\system_fstype.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB GETSYSTYPE
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TEAM嵌套.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\test_read_cmd.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIM查询.wcs` - themes=disk-partition,messages-events-hotkeys; #!PECMD
+- `示例\windows版本.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\克隆运行变量.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\内存成组命令1.wcs` - themes=variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\内存成组命令2.wcs` - themes=startup-shell,variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\列出所有进程.wcs` - themes=flow-functions,messages-events-hotkeys,process-dll; FIND --pid*@  &&L,
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可以调用内部命令的内部脚本示例.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\可以调用内部命令的内部脚本示例2.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\可变定时器.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; WIN1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多线程示例.WCS` - themes=flow-functions,process-dll,messages-events-hotkeys; _SUB  ThreadFun1   //子线程1的工组
+- `示例\多行定时器.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\子目录级数FORX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\字符串格式化.WCS` - themes=variables-strings,messages-events-hotkeys; SET$ V=*1000   //1000字符 接收区
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\批处理形式的WCS脚本.cmd` - themes=startup-shell,flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; ::hidecmd::
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\控件无默认焦点.wcs` - themes=gui-controls,flow-functions,messages-events-hotkeys; WIN1
+- `示例\插件TEST.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\格式化分区信息.wcs` - themes=gui-controls,tables-lists,variables-strings,disk-partition; risk=PART; #!PECMD
+- `示例\正常系统系统热键.wcs` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\正常系统系统热键2.wcs` - themes=startup-shell,flow-functions,messages-events-hotkeys; @IFEX X.LOG, LOGS * X.LOG
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\测试内存不足.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; LOGS  **2 * %CurFile%.LOG
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\环境变量同步-精准.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=REGI; ENVI^ EnviMode=1
+- `示例\环境变量同步.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; ENVI^  EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\空格对齐.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$  SP10=*10 0x20   //10个空格
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\窗口HKEY.WCS` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口和MESS同时出.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\获取文件位置.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\获得指针中的内容02.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$# &&wi0=41 00 41 00 41 00  *514 00  31 32 33 34 35 36 37 38 39 3A 3B 3C 3D 3E 3F 30  
+- `示例\获得指针中的内容03.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\计算耗时.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-标准错误输出.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调试终端.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; FORX * 1 2 3 4,&i, TEAM WRIT CONOUT$,$+0,调试终端1234| WAIT 1000
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\超长命令行.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ Forcelocal=1
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\非窗口控件操作.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## MOUN (8)
+
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\UD支持.wcs` - themes=variables-strings,process-dll,disk-partition; MOUN -udm  listud  &V  -udmask: 0x78 \\.\PhysicalDrive1 ""
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIM查询.wcs` - themes=disk-partition,messages-events-hotkeys; #!PECMD
+
+## MSTR (84)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\system_fstype.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB GETSYSTYPE
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\windows版本.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\可以调用内部命令的内部脚本示例.wcs` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; #!pecmd
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\备份恢复分区.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; EXIT  //危险， 要运行，注释本行
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\子目录级数FORX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\格式化分区信息.wcs` - themes=gui-controls,tables-lists,variables-strings,disk-partition; risk=PART; #!PECMD
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+
+## NAME (13)
+
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\复杂_长REG.reg.ini` - themes=variables-strings,files-registry-shortcuts; risk=REGI; SET$ NL=0D 0A
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\解答集\怎么获取tasklist_nh取得的程序名.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+
+## NOTE (3)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+
+## NTPC (3)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+
+## NUMK (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## PAGE (4)
+
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\StartKBD破解.wcs.wcs` - themes=process-dll,files-registry-shortcuts; risk=REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## PART (40)
+
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\创建混合MBR.wcs` - themes=startup-shell,variables-strings,disk-partition; risk=PART; LOGS * X.LOG
+- `示例\备份恢复分区.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; EXIT  //危险， 要运行，注释本行
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复MBROS_MBR.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; risk=FILE,PART; _SUB RestoreMBROS_MBR  //保留菜单
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\格式化分区信息.wcs` - themes=gui-controls,tables-lists,variables-strings,disk-partition; risk=PART; #!PECMD
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+
+## PATH (9)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+
+## PBAR (20)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\进度条加文本.WCS` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+
+## PCIP (3)
+
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+
+## PINT (2)
+
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## POS (42)
+
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视本窗口位置.wcs` - themes=flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## PUTF (8)
+
+- `示例\TESTMBR.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DISK,PART; EXIT   //下面很危险， 作为示例别运行，要运行，注释掉本行
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\备份恢复分区.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; EXIT  //危险， 要运行，注释本行
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\恢复MBROS_MBR.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; risk=FILE,PART; _SUB RestoreMBROS_MBR  //保留菜单
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+
+## RADI (9)
+
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+
+## RAMD (5)
+
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\IMD加载卸载.wcs` - themes=disk-partition; IMDISK 加载ISO（自动按需加载Imdisk驱动）：
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+
+## RAND (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## READ (26)
+
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD2012读取整个文件.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\PECMD4不能运行的代码.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; LOGS  X.LOG
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\test_read_cmd.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\内存成组命令1.wcs` - themes=variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\内存成组命令2.wcs` - themes=startup-shell,variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+
+## RECY (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## REGI (23)
+
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\StartKBD破解.wcs.wcs` - themes=process-dll,files-registry-shortcuts; risk=REGI; #code=936
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\复杂_长REG.reg.ini` - themes=variables-strings,files-registry-shortcuts; risk=REGI; SET$ NL=0D 0A
+- `示例\环境变量同步-精准.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=REGI; ENVI^ EnviMode=1
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## RPOS (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## RSTR (4)
+
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\磁盘符列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB XX,W200H200
+
+## RUNS (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## SBAR (2)
+
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+
+## SCRN (14)
+
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## SED (14)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\windows版本.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\内存成组命令1.wcs` - themes=variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\内存成组命令2.wcs` - themes=startup-shell,variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+
+## SEND (16)
+
+- `示例\0体积截图.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; THREAD* WAIT  3900
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## SERV (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## SET (220)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CONTINUE_BREAK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEVI列出ID.wcs` - themes=variables-strings,device-network-ipc,messages-events-hotkeys; risk=DEVI; #code=950T936
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\envi-env.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\list_pcip.wcs` - themes=flow-functions,variables-strings,device-network-ipc,messages-events-hotkeys; ENVI ^ ForceLocal=1
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\PECMD2012读取整个文件.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #code=936
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PE对象制作和提取.wcs` - themes=variables-strings,messages-events-hotkeys; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\popmenu_测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET &TPM_RIGHTALIGN=0x0008
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\ShuZu数组.WCS` - themes=flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\struct结构体.wcs` - themes=variables-strings,messages-events-hotkeys; LOGS * %&CurFile%.LOG
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\WM_消息.wcs` - themes=variables-strings,messages-events-hotkeys; SET  ::WM_REFLECT_BASE=0xBC00
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\内存成组命令1.wcs` - themes=variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\内存成组命令2.wcs` - themes=startup-shell,variables-strings,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可变定时器.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; WIN1
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\右键注册器\Burner.wcs.ini` - themes=gui-controls,variables-strings; SET MENU=焚化文件
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\复杂_长REG.reg.ini` - themes=variables-strings,files-registry-shortcuts; risk=REGI; SET$ NL=0D 0A
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\多行定时器.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\子目录级数FORX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^  ForceLocal=1
+- `示例\字符串格式化.WCS` - themes=variables-strings,messages-events-hotkeys; SET$ V=*1000   //1000字符 接收区
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\批处理形式的WCS脚本.cmd` - themes=startup-shell,flow-functions,variables-strings,files-registry-shortcuts; risk=FILE; ::hidecmd::
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\最近一级的PE变量继承为环境变量.wcs` - themes=variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试内存不足.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; LOGS  **2 * %CurFile%.LOG
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\环境变量同步-精准.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=REGI; ENVI^ EnviMode=1
+- `示例\环境变量同步.wcs` - themes=variables-strings,process-dll,messages-events-hotkeys; ENVI^  EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\监视本窗口位置.wcs` - themes=flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\获得指针中的内容03.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\计算耗时.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\超长命令行.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ Forcelocal=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## SHEL (5)
+
+- `示例\SHEL切换到Explorer.wcs` - themes=startup-shell,flow-functions,process-dll; SHEL %SystemRoot%\explorer.exe
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\最精简PECMD.INI\PECMD.INI` - themes=startup-shell,messages-events-hotkeys; risk=FBWF; FBWF P40  L60  H96
+
+## SHOW (15)
+
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+
+## SHUT (4)
+
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+
+## SITE (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## SIZE (19)
+
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## SLID (2)
+
+- `示例\滑块演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+
+## SOCK (15)
+
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SMART硬盘信息.wcs.LOG` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; 1	{ENTER:E:\MiniGG_Project\WinPE\PECMD2012.1.88.05.94Stable-230817B\示例\SMART硬盘信息.wcs}
+- `示例\WMI1.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+
+## SPIN (3)
+
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+
+## SSTR (1)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## STRL (10)
+
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## SUBJ (12)
+
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+
+## SWIN (10)
+
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+
+## TABL (29)
+
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+
+## TABS (17)
+
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABS_标签切换2.txt` - themes=gui-controls,tables-lists; 》》  // 请教一下，当标签在Title1和Title2之间来回切换（多次）时，以上两个控件（GR001、StayHere）仍能显示该怎么办？
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+
+## TEAM (221)
+
+- `示例\0体积截图.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; THREAD* WAIT  3900
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CPU-P.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DISK定C的用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; @TEAM DISK -check ,,,3,Z:,2   //U盘
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\envi-env.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\ENVI-sys.wcs` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GETALLMBR.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\ISO加载卸载.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; Win10：
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\LIST_UDISK.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys,tables-lists; ENVI UDISK=
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\mailslot示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\pipe示例.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\pipe示例2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=950T936
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SHEL切换到Explorer.wcs` - themes=startup-shell,flow-functions,process-dll; SHEL %SystemRoot%\explorer.exe
+- `示例\SHEL切换到My桌面.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE; ENVI  PE_DESK=%SystemRoot%\System32\PECMD_dsk.exe
+- `示例\ShuZu数组.WCS` - themes=flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\system_fstype.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB GETSYSTYPE
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEAM嵌套.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\VHD_Query.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; @TEAM ENVI^ ForceLocal=1| ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\windows版本.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\列出U盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,FILE,PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\列出所有网卡.WCS` - themes=flow-functions,variables-strings,device-network-ipc,files-registry-shortcuts; ENVI^  FORCELOCAL=1
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多行定时器.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\快速测试PECMD.INI` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART; FIND $[ %&CurDrv%=%SystemDrive% & '%~1'='' ],!! FORX \MY.81.PECMD.DBG.INI,&&F,1, TEAM LOAD
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\特殊捕捉.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^ EnviMode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\监视本窗口位置.wcs` - themes=flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\磁盘分区信息.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; #!PECMD
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\窗口HKEY.WCS` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口和MESS同时出.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\计算耗时.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\调用进程传回数据-共享内存.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调用进程传回数据-标准错误输出.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调试终端.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; FORX * 1 2 3 4,&i, TEAM WRIT CONOUT$,$+0,调试终端1234| WAIT 1000
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\超长命令行.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ Forcelocal=1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\非窗口控件操作.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## TEMP (3)
+
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+
+## TEXT (4)
+
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+
+## THREAD (31)
+
+- `示例\0体积截图.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; THREAD* WAIT  3900
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\LOCK_测试.wcs` - themes=flow-functions; _SUB MyMESS,L%~1W250H150,%~2  //可定位对话框
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE开机后加载IMDisk设置临时文件和虚拟内存.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; EXIT
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\X.LOG` - themes=gui-controls,tables-lists,flow-functions,variables-strings; 2	[LOGS * X.LOg]	<0>	:操作成功完成。
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多线程示例.WCS` - themes=flow-functions,process-dll,messages-events-hotkeys; _SUB  ThreadFun1   //子线程1的工组
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+
+## TIME (57)
+
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可变定时器.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; WIN1
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多行定时器.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\拖动敏感区.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\非窗口控件操作.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## TIPS (20)
+
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+
+## USER (4)
+
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\以其它用户运行程序.wcs` - themes=process-dll; risk=USER; EXEC --user:zhangsan --passwd:123 cmd.exe
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+
+## WAIT (70)
+
+- `示例\0体积截图.wcs` - themes=flow-functions,process-dll,messages-events-hotkeys; THREAD* WAIT  3900
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\StartKBD破解.wcs.wcs` - themes=process-dll,files-registry-shortcuts; risk=REGI; #code=936
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD-Private.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; ENVI^ EnviMode=1
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\启动内存盘IE.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,USER; TEAM ENVI^ EnviMode=1| ENVI^ ForceLocal=1
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\抓屏.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; SCRN -cap screen.bmp,0:0
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\桌面守护者.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\正常系统系统热键.wcs` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\空闲休眠.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\空闲关机.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=SHUT; #!PECMD
+- `示例\窗口查询.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; FIND --wid &&WID,无标题 - 记事本
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\自动脚本2.WCS` - themes=flow-functions,variables-strings,process-dll; #code=936
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\调试终端.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; FORX * 1 2 3 4,&i, TEAM WRIT CONOUT$,$+0,调试终端1234| WAIT 1000
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+- `示例\非窗口控件操作.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## WALL (2)
+
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+
+## WRIT (9)
+
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TEST_FILE_PATH.wcs` - themes=variables-strings,process-dll,files-registry-shortcuts,messages-events-hotkeys; risk=FILE; MDIR  aaaa\bbb\ddd\eee
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\调用进程传回数据-标准错误输出.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; risk=DEVI; ENVI^ EnviMode=1
+- `示例\调试终端.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; FORX * 1 2 3 4,&i, TEAM WRIT CONOUT$,$+0,调试终端1234| WAIT 1000
+- `示例\进程同步.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE,REGI; ENVI^ Envimode=1
+
+## _END (293)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT-LABE-3D轮廓演示.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WIN3,W350H333,EDIT LABE 3D轮廓演示,
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit滚动.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI A=XXXXXX0
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\flash-jjmn.wcs` - themes=gui-controls,flow-functions,visual-media; ENVI^ EnviMode=1
+- `示例\flash6.wcs` - themes=gui-controls,flow-functions,visual-media; ENVI^ EnviMode=1
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\Gui进度测试.wcs` - themes=gui-controls,flow-functions,process-dll; WIN1
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\import1.wcs` - themes=flow-functions,messages-events-hotkeys; _SUB  IMPORT_FUN
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LABE_CENTORX.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI$ NL=0d 0a
+- `示例\LABE透明文本.wcs` - themes=gui-controls,flow-functions,process-dll; call @Win1
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LOAD函数.wcs` - themes=startup-shell,flow-functions,process-dll,messages-events-hotkeys; MESS 文件 MAIN
+- `示例\LOCK_测试.wcs` - themes=flow-functions; _SUB MyMESS,L%~1W250H150,%~2  //可定位对话框
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\MENU_测试.wcs` - themes=gui-controls,flow-functions,process-dll; #code=936 //GBK
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\popmenu_测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET &TPM_RIGHTALIGN=0x0008
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\system_fstype.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB GETSYSTYPE
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TEST_消息映射.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\使窗口最小使化2.WCS` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\凸起的LABE.wcs` - themes=gui-controls,flow-functions; ENVI^ EnviMode=1
+- `示例\分割线.wcs` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\可变定时器.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; WIN1
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\固定窗口.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WinMenu, L200T100W200H150,,,,-
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多线程示例.WCS` - themes=flow-functions,process-dll,messages-events-hotkeys; _SUB  ThreadFun1   //子线程1的工组
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\多行定时器.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\恢复MBROS_MBR.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; risk=FILE,PART; _SUB RestoreMBROS_MBR  //保留菜单
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拖动敏感区.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件无默认焦点.wcs` - themes=gui-controls,flow-functions,messages-events-hotkeys; WIN1
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滑块演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\监视本窗口位置.wcs` - themes=flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\磁盘符列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB XX,W200H200
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\空格对齐.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$  SP10=*10 0x20   //10个空格
+- `示例\窗口HKEY.WCS` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口和MESS同时出.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\获得指针中的内容02.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$# &&wi0=41 00 41 00 41 00  *514 00  31 32 33 34 35 36 37 38 39 3A 3B 3C 3D 3E 3F 30  
+- `示例\获得指针中的内容03.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本.WCS` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\限高List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\颜色.无焦点.进度-按钮.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^  ForceLocal=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+
+## _ENDFILE (10)
+
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+
+## _SUB (294)
+
+- `示例\7z.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; ENVI^ EnviMode=1
+- `示例\7z进度信息.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\BCDTOOL.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK; #code=936
+- `示例\BigTabl2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\bingbing.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\BootOrder_EFI-Set.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\BROWDirX.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\BuildIcon.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\CallAllDllSort.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; _SUB CallAllDllSort
+- `示例\CheckCmd.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; #!PECMD
+- `示例\CheckHybridMBR.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB CheckHybridMBR
+- `示例\CPU.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX D:\X.LOG, LOGS * D:\X.LOG
+- `示例\CursorTest.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\DateTime.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\DEBUG测试\TABLX86背景变灰的问题.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ FORCELOCAL=1
+- `示例\DEBUG测试\子窗口控件关闭卡死.检测.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\DiskOnline磁盘联机.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\DROPFILE_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\EDIT-LABE-3D轮廓演示.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WIN3,W350H333,EDIT LABE 3D轮廓演示,
+- `示例\EDIT_ReadOnly.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit位置.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\EDIT修改并定位.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\Edit内容改变.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\Edit内容改变2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &EN_CHANGE=0x0300
+- `示例\Edit内容改变3.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI &&WM_COMMAND=0x0111
+- `示例\edit加解密.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\EDIT更新显示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\Edit滚动.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI A=XXXXXX0
+- `示例\EXECTimeout.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB EXECTimeOut,L0T0W1H1
+- `示例\EXIT-FORX-MESS.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @MyMainWIN
+- `示例\FindActive.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\FindCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FINDCDROM
+- `示例\FindCDROMPhy.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; @SET &OldLOGS=%&__LOGS%
+- `示例\FindDiskCDROM.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB FindDiskCDROM
+- `示例\FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\flash-jjmn.wcs` - themes=gui-controls,flow-functions,visual-media; ENVI^ EnviMode=1
+- `示例\flash6.wcs` - themes=gui-controls,flow-functions,visual-media; ENVI^ EnviMode=1
+- `示例\FmtUDEx.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; risk=DFMT; #code=936T950
+- `示例\GET_DRV_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB  GET_DRV_TP
+- `示例\GET_NETCARD.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI WK1=NA
+- `示例\GetBootDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GetIP.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\GetPhyPt.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  GetPhyPt
+- `示例\GetPtDev.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART,REGI; IFEX %CurFile%.LOG, LOGS * %CurFile%.LOG
+- `示例\GIF动画演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\Gui进度测试.wcs` - themes=gui-controls,flow-functions,process-dll; WIN1
+- `示例\HasNetLink.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ EnviMode=1
+- `示例\HKEY注销.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\HKEY注销2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\IMAGE_Chek.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLOcal=1
+- `示例\import1.wcs` - themes=flow-functions,messages-events-hotkeys; _SUB  IMPORT_FUN
+- `示例\IPADDR_TEST.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\IPAD清空.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; ENVI^ ForceLocal=1
+- `示例\IsConnectInternet.wcs` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; IFEX %&CurFile%.LOG, LOGS --2 * %&CurFile%.LOG
+- `示例\KillApps.WCS` - themes=flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LABE_CENTORX.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI$ NL=0d 0a
+- `示例\LABE透明文本.wcs` - themes=gui-controls,flow-functions,process-dll; call @Win1
+- `示例\LIST_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  LIST_PART_TP
+- `示例\LIST_TEST_INPUT.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB windows1,W220H220,
+- `示例\ListDiskVol.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LIST子窗口数据.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; ENVI^ ENVIMODE=1
+- `示例\LIST的isel用法.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.LOG
+- `示例\List直接设置.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * X.log
+- `示例\LIST移动鼠标通知演示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\LOAD函数.wcs` - themes=startup-shell,flow-functions,process-dll,messages-events-hotkeys; MESS 文件 MAIN
+- `示例\LOCK_测试.wcs` - themes=flow-functions; _SUB MyMESS,L%~1W250H150,%~2  //可定位对话框
+- `示例\login_pecmd.ini` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGIN_WIN
+- `示例\MBROS映射.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=PART,SHOW,SHUT; #!PECMD
+- `示例\MENU_测试.wcs` - themes=gui-controls,flow-functions,process-dll; #code=936 //GBK
+- `示例\Mk3PART.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DFMT,DISK,PART,SHOW; #code=936T950
+- `示例\MKPECMDBIG5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; #!PECMD
+- `示例\mount500M.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,SHOW; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\mount_label.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; _SUB GETLABEL
+- `示例\MSG.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\NetShare.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; @IFEX %&CurFile%.LOG, LOGS * %&CurFile%.LOG
+- `示例\OnMsg.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\ORDDISK.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART,REGI,SHOW; ENVI^ ForceLocal=1
+- `示例\ORDERUSB.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=REGI,SHOW; _SUB  FREEUSB
+- `示例\PECMD列出进程.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示出来的因多次转换，而失真
+- `示例\Pecmd数组.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B.1.1=1_1
+- `示例\Pecmd数组2.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  B[1.1]=1_1
+- `示例\Pecmd数组3.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI  &&B[1.1]=1_1
+- `示例\PECMD查看LOGS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\PECMD自删除演示.exe.autoapp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^  EnviMode=1
+- `示例\PECMD进程管理器.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; @TEAM ENVI^ EnviMode=1|ENVI^ ForceLocal=1   //这个不能掉了，否则显示失真
+- `示例\PECMD集成测试\PECMD集成测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DEVI; _SUB BUG说明
+- `示例\PETOOLS_LINK.WCS` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=FILE; #!PECMD
+- `示例\PE后台抓屏.WCS` - themes=startup-shell,flow-functions,variables-strings,process-dll; EXEC "%&MyName%" LOAD "%&CurFile%"*AutoCap 3000  1000
+- `示例\PING.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING1.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\PING2.WCS` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; #code=936
+- `示例\popmenu_测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET &TPM_RIGHTALIGN=0x0008
+- `示例\RADI_CHEK_TRANS_6法.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\readini.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB READINI // [-f filename[=%READINI_STORE%]]  [-ret UsrRetName] TAG NAME  [DEF_VAL]
+- `示例\RICHEDIT-EN_CHANGE--新版不用了.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::EN_CHANGE=0x0300
+- `示例\RichEdit-替换特殊符号.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\RICHEDIT1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_DROPFILES                    =0x0233
+- `示例\richeditmenu.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET ::WM_RBUTTONDOWN=0x0204
+- `示例\RSMB.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; risk=FILE; #!pecmd
+- `示例\RUNASUSER.WCS` - themes=flow-functions,variables-strings,process-dll; risk=USER; SET  ::WM_KEYDOWN                      =0x0100
+- `示例\SBAR-Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SelDirFiles.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\SeTemp.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; _SUB Setemp
+- `示例\SetLimitText.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\SHOW_PART_TP.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; _SUB  SHOW_PART_TP
+- `示例\SMART硬盘信息.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=DISK,FILE; LOGS --tmp --p --2 * %CurFile%.LOG
+- `示例\sort.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\SORTNUM.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; _SUB SORTNUM
+- `示例\SPIN_TEST.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_MOUSEENTER                   =0x1000
+- `示例\SwapDrv.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\SWIN.测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI$ &&NL=0d 0a
+- `示例\SWIN_dpi.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\swinbar-color.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\SWIN改变大小响应滚动条.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\SWIN穿透操作.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENVIMODE=1
+- `示例\system_fstype.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; _SUB GETSYSTYPE
+- `示例\TABL_SCROLL_VISABLE.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL_TEST_SCROLL_VISABLE_POPMENU.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; #!PECMD
+- `示例\TABL在TABS中查询.TXT` - themes=flow-functions,variables-strings,process-dll,tables-lists; PECMD标准方法1: //直接操作
+- `示例\TABL在TABS中查询1.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询1同名.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询2.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL在TABS中查询3.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0a
+- `示例\TABL多行.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABL多行_多列VAL-图片-关联-勾选图标.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ ForceLocal=1
+- `示例\TABS_标签切换2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS_标签切换2另.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &&::WM_LBUTTONDOWN=0x0201
+- `示例\TABS属性页表.画中画.窗口类实例_TEST.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI$ &&NL=0d 0a
+- `示例\TABS模拟.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\TaskbarPbr-tst.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=FILE; ENVI^ ForceLocal=1
+- `示例\TEST1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=HKEY; ENVI$ NL=0d 0a
+- `示例\Test7Zip.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Alias -opt SevenZipSetOwnerWindowEx=CALL $--ret:*  7_zip32.dll,SevenZipSetOwnerWind
+- `示例\TEST_消息参数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TEST_消息映射.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\TestDrvInf.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DEVI,FILE; #!PECMD
+- `示例\THREAD个数.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\TimerWallpaper.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD, LOGS *D:\DEBUG_PECMD.LOG
+- `示例\timer限次定时器_test.wcs` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\tips-ts.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; _SUB Mouse_In
+- `示例\TrapClose_Test.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\TREE.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=950T936
+- `示例\TrimX.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\UDTOOL.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; #code=936
+- `示例\VHD.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,PART,REGI; #!PECMD
+- `示例\VHD_ISO私有加载.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; SET &retvhd=
+- `示例\WCS2HTMLBBS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DEVI,DISK,EJEC,FBWF,FILE,HIVE,HKEY,PART,REGI,SERV,SHOW,SHUT,USER; #!PECMD2012
+- `示例\Wifi测试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\WIN8PE登录\admin.ini` - themes=startup-shell,flow-functions,variables-strings,process-dll; risk=FILE,REGI; LOGS **2 * E:\Admin.LOG
+- `示例\WIN8PE登录\su.ini` - themes=startup-shell,flow-functions,process-dll,files-registry-shortcuts; risk=FILE,REGI; LOGS **2 * E:\su.log
+- `示例\WIN8任务栏.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_LBUTTONDOWN                  =0x0201
+- `示例\不同透明度窗口.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\不同透明度窗口2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\使窗口最小使化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SYSCOMMAND=0x0112
+- `示例\使窗口最小使化2.WCS` - themes=gui-controls,flow-functions,variables-strings; WIN1
+- `示例\信号量演示.wcs` - themes=gui-controls,flow-functions,variables-strings,device-network-ipc; #code=936
+- `示例\共享内存.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; #code=936
+- `示例\关于多线程5.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; CALL SHOWFIRST
+- `示例\凸起的LABE.wcs` - themes=gui-controls,flow-functions; ENVI^ EnviMode=1
+- `示例\分割线.wcs` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\分区演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区演示.说明框2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK,PART; #!PECMD
+- `示例\分区管理.wcs` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; #!pecmd
+- `示例\分辨率变化时自动调整.wcs` - themes=startup-shell,flow-functions,variables-strings,process-dll; ENVI^  EnviMode=1
+- `示例\分页模拟演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=DISK; #!PECMD
+- `示例\列出磁盘并自动刷新.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\动态进度条\动态进度条文本.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\动态进度条\动态进度条文本1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IFEX X.LOG, LOGS * X.LOG
+- `示例\单击停止定时器.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; IMPORT  WM_消息.wcs
+- `示例\发送字符串消息.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\可DEL定时器.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180,PECMD%PECMDVER%可变大小,,,,,-size
+- `示例\可变定时器.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; WIN1
+- `示例\右键注册器\Burner.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE,REGI; IFEX %&CurDir%\X.LOG, LOGS *%&CurDir%\X.%&__PID%.LOG
+- `示例\命令数组.WCS` - themes=flow-functions,variables-strings,process-dll,files-registry-shortcuts; LOGS *X.LOG
+- `示例\固定窗口.wcs` - themes=gui-controls,flow-functions,process-dll; _SUB WinMenu, L200T100W200H150,,,,-
+- `示例\图片转换.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI ?&&Ver=WinVer
+- `示例\复件FINDFILES.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=FILE,REGI; #!PECMD
+- `示例\外置子窗口演示.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\多信号等待.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; ENVI^ ENviMode=1
+- `示例\多级菜单+窗口菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\多线程.界面长时间初始化.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; LOGS *\xx.log
+- `示例\多线程优化的ManulSetLoadMode.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; ENVI CFG=CFG.INI
+- `示例\多线程后台等待某键.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB FlashK,W110H60,,,,-#30,,-top -nocap //顶层闪一下信息 // 模拟神州笔记本的 热键服务
+- `示例\多线程示例.WCS` - themes=flow-functions,process-dll,messages-events-hotkeys; _SUB  ThreadFun1   //子线程1的工组
+- `示例\多行单元个选择.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  &::WM_LBUTTONDOWN=0x0201
+- `示例\多行定时器.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\子窗口主窗口1改正.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\定位MESS.WCS` - themes=flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\定时关机脚本.wcs` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ ForceLocal=1
+- `示例\定时提醒.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\定时提醒旧版.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936
+- `示例\实时调试.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS * CONOUT$
+- `示例\将窗口定义为私有的辅佐函数.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB SetPrivateWin
+- `示例\弹出式菜单.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\恢复MBROS_MBR.WCS` - themes=flow-functions,variables-strings,disk-partition,files-registry-shortcuts; risk=FILE,PART; _SUB RestoreMBROS_MBR  //保留菜单
+- `示例\恢复WINDOWS.WCS` - themes=gui-controls,tables-lists,startup-shell,flow-functions; risk=DISK,PART,SHOW; _SUB InitCONFIG //配置
+- `示例\恢复性卸载.WCS` - themes=flow-functions,variables-strings,disk-partition; risk=SHOW; #!PECMD
+- `示例\悄悄操作鼠标.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\抓图界面.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\拖动控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!pecmd
+- `示例\拖动敏感区.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN1
+- `示例\拷贝测速.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按下不起的按钮.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\按钮提示.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_MOUSEHOVER=0x02A1
+- `示例\按键检测.wcs` - themes=gui-controls,flow-functions,variables-strings; ENVI^   ForceLocal=1
+- `示例\捕捉TABL滚动条鼠标左键.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\捕鼠器2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\控件上AltMove1.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件上AltMove2.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\控件无默认焦点.wcs` - themes=gui-controls,flow-functions,messages-events-hotkeys; WIN1
+- `示例\文件数据加密.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; #code=936T950
+- `示例\文字不透明窗口透明.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; WIN2
+- `示例\无激活无焦点按钮.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\无激活无焦点按钮2.WCS` - themes=gui-controls,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\时间转换.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; ENVI^ ALIAS -opt FileTimeToSystemTime=CALL $--ret:* Kernel32.DLL,FileTimeToSystemTime,
+- `示例\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\杀死祖母.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; #code=936T950
+- `示例\没有键盘焦点.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  ::WM_SETFOCUS                     =0x0007
+- `示例\测计时精度.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\测试BROW.wcs` - themes=gui-controls,flow-functions,process-dll,files-registry-shortcuts; risk=FILE; WIN5
+- `示例\测试窗口抖动.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^ EnviMode=1
+- `示例\浏览图标.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标2.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图标3.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX DEBUG_PECMD.LOG, LOGS *DEBUG_PECMD.LOG
+- `示例\浏览图片.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; IFEX D:\DEBUG_PECMD.LOG, LOGS **ln=1 * D:\DEBUG_PECMD.LOG
+- `示例\滑块演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  ForceLocal=1
+- `示例\滚动条对应为一列表.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\滚动条滚动.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^  ForceLocal=1
+- `示例\物理磁盘列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; _SUB XX,W200H200
+- `示例\物理磁盘列表详细.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\物理磁盘列表详细_可过滤.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=DISK,PART; ENVI^  EnviMode=1
+- `示例\特别执行PENetwork.wcs` - themes=flow-functions,variables-strings,process-dll,device-network-ipc; ENVI^  Envimode=1
+- `示例\生成磁盘镜像.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=FILE,PART; #!PECMD
+- `示例\生日快乐歌.wcs` - themes=flow-functions,variables-strings,process-dll; ENVI^ ForceLocal=1
+- `示例\画布演示-画线.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\画布演示.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\监视多个变化.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\监视本窗口位置.wcs` - themes=flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\眼睛护士.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #!PECMD
+- `示例\磁盘符列表.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; _SUB XX,W200H200
+- `示例\禁止窗口关闭.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\禁用标签1和2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; SET  ::WM_LBUTTONDOWN                  =0x0201
+- `示例\禁用金山独霸服务.系统根目录下.wcs` - themes=flow-functions,variables-strings,process-dll,disk-partition; risk=HIVE,REGI; ENVI^ EnviMode=1
+- `示例\移动大小窗口和控件.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; _SUB WIN1,L100T300W250H180
+- `示例\空格对齐.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$  SP10=*10 0x20   //10个空格
+- `示例\窗口HKEY.WCS` - themes=flow-functions,messages-events-hotkeys; risk=HKEY; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口可见切换.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL win01
+- `示例\窗口和MESS同时出.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\窗口托盘测试.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936
+- `示例\窗口热键.wcs` - themes=gui-controls,flow-functions,process-dll,messages-events-hotkeys; risk=HKEY; @IFEX X.LOG, LOGS * X.LOG
+- `示例\繁体测试.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #####code=UNICODE-BOM
+- `示例\繁简体切换演示.WCS` - themes=gui-controls,startup-shell,flow-functions,variables-strings; risk=FILE; #code=936T950
+- `示例\线程测试.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\网络通讯.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS *E:\X.LOG
+- `示例\背景进度条-PBAR光滑.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^ EnviMode=1
+- `示例\自制MESS.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; MYMESS  标题：你好 信息你好吗\nsss
+- `示例\自动脚本支持函数.WCS` - themes=gui-controls,flow-functions,variables-strings; ENVI &&ETOOL=T:\PE_RESEDIT\ResEdit.ntr   //编辑工具
+- `示例\自动调整大小-可变大小.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; SET  WM_SIZE=0x0005
+- `示例\获取盘符或分区对应的Volume.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART,SHOW; #code=936
+- `示例\获得指针中的内容02.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI$# &&wi0=41 00 41 00 41 00  *514 00  31 32 33 34 35 36 37 38 39 3A 3B 3C 3D 3E 3F 30  
+- `示例\获得指针中的内容03.wcs` - themes=flow-functions,variables-strings,messages-events-hotkeys; ENVI^ ForceLocal=1
+- `示例\表格.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS *x3.log
+- `示例\表格和EDIT内按回车键.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\表格选择单元格并记录.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; LOGS x23.log
+- `示例\解答集\_SUB内延时.wcs` - themes=gui-controls,flow-functions,variables-strings,disk-partition; risk=SHOW; WIN1
+- `示例\解答集\ListDrvVol.wcs` - themes=flow-functions,variables-strings,disk-partition,messages-events-hotkeys; _SUB ListDrvVol
+- `示例\解答集\最大窗口.WCS` - themes=flow-functions,variables-strings,process-dll,visual-media; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\设定背景色.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; ENVI^  Forcelocal=1
+- `示例\设置查询子界面4种方法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; ENVI^ EnviMode=1
+- `示例\读键盘灯_ 状态.wcs` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\超级捕捉.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1
+- `示例\超长List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN1
+- `示例\软键盘\软键盘.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘.旧.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘V2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; LOGS * X.LOG
+- `示例\软键盘\软键盘v3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; #code=936T950
+- `示例\软键盘\软键盘v4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\软键盘\软键盘v5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; risk=REGI; #code=936T950
+- `示例\运行一次实例.WCS` - themes=flow-functions,variables-strings,files-registry-shortcuts,messages-events-hotkeys; risk=FILE,REGI; #!pecmd
+- `示例\进度条加文本.WCS` - themes=gui-controls,flow-functions,process-dll; CALL @WIN1
+- `示例\进度条加文本2.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本3.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本4.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进度条加文本5.WCS` - themes=gui-controls,flow-functions,variables-strings,process-dll; CALL @WIN1
+- `示例\进程管理器V2.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=REGI; #code=936T950
+- `示例\进程间传递字符串.wcs` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; IFEX %CurFile%.LOG, LOGS --2 *   %CurFile%.LOG
+- `示例\退出嵌套的函数.WCS` - themes=flow-functions,variables-strings,process-dll,messages-events-hotkeys; #!PECMD
+- `示例\选择虚存磁盘.WCS` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=HKEY,REGI; IFEX X.LOG, LOGS * X.LOG
+- `示例\限高List.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; CALL @WIN3
+- `示例\随字体自动调整大小.wcs` - themes=gui-controls,startup-shell,flow-functions,variables-strings; TEAM ENVI^  ForceLocal=1|  ENVI^ EnviMode=1
+- `示例\隐藏分区的算法.wcs` - themes=gui-controls,tables-lists,flow-functions,variables-strings; risk=PART; #!PECMD
+- `示例\颜色.无焦点.进度-按钮.wcs` - themes=gui-controls,flow-functions,variables-strings,visual-media; ENVI^  ForceLocal=1
+- `示例\鼠标模拟.WCS` - themes=gui-controls,flow-functions,variables-strings,messages-events-hotkeys; TEAM ENVI^ ENVIMODE=1| ENVI^ FORCELOCAL=1

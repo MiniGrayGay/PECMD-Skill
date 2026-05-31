@@ -1,0 +1,15 @@
+*
+!*/
+
+PECMD-Pro-Max/
+scripts/
+示例/
+测试编码/
+pecmd/
+PECMD2012.1.88.05.94-CN.txt
+PECMD原始*.EXE
+
+!.gitignore
+!SKILL.md
+!references/
+!references/**
